@@ -5,7 +5,12 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="2a45841b-f2fa-4375-aa49-dce3f8244183" name="Changes" comment="maj">
-      <change afterPath="$PROJECT_DIR$/TP4/Exo8.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TP6/Exo1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TP6/Exo2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TP6/Exo3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TP6/Exo4.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/R107.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/R107.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -30,17 +35,79 @@
     &quot;assignee&quot;: &quot;djjii67&quot;
   }
 }</component>
-  <component name="GithubPullRequestsUISettings">{
-  &quot;selectedUrlAndAccountId&quot;: {
-    &quot;url&quot;: &quot;https://github.com/djjii67/R107.git&quot;,
-    &quot;accountId&quot;: &quot;755d2062-dbc2-433b-9fba-d26dc6bcb078&quot;
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/djjii67/R107.git",
+    "accountId": "6176aebf-6275-4669-8cc3-85b2d8946341"
   }
-}</component>
+}]]></component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0002306954697118" />
+      <entry key="S2" value="1.2583700292405546" />
+      <entry key="S5" value="2.3238987714190316" />
+      <entry key="S10" value="3.7046512122203707" />
+      <entry key="S30" value="7.534219327318325" />
+      <entry key="S60" value="12.117469796760593" />
+      <entry key="M2" value="20.363086548756055" />
+      <entry key="M5" value="38.07379881378885" />
+      <entry key="M10" value="62.6676372710104" />
+      <entry key="M15" value="83.28940747204145" />
+      <entry key="M30" value="123.06060545256983" />
+      <entry key="H1" value="157.12722264761024" />
+      <entry key="H2" value="179.95554664778757" />
+      <entry key="H4" value="193.24792711290797" />
+      <entry key="D1" value="205.43253572158667" />
+      <entry key="W1" value="207.63045249451025" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="2.0115851932306738E-51" />
+      <entry key="MS500" value="7.256173961068838E-11" />
+      <entry key="S2" value="0.0029186157482991117" />
+      <entry key="S5" value="0.0968435793186437" />
+      <entry key="S10" value="0.3113258807159912" />
+      <entry key="S30" value="0.7582370768608303" />
+      <entry key="S60" value="1.2930835225087656" />
+      <entry key="M2" value="2.130736139323943" />
+      <entry key="M5" value="3.993237492279095" />
+      <entry key="M10" value="6.5912565927785725" />
+      <entry key="M15" value="8.616777600449323" />
+      <entry key="M30" value="12.340338946612945" />
+      <entry key="H1" value="15.440977914603867" />
+      <entry key="H2" value="17.494541145397253" />
+      <entry key="H4" value="18.68408640570498" />
+      <entry key="D1" value="19.77126718588842" />
+      <entry key="W1" value="19.96708449740329" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.36349312933007766" />
+      <entry key="MS500" value="0.8169934351146166" />
+      <entry key="S2" value="1.1996650992724922" />
+      <entry key="S5" value="2.3442671007035822" />
+      <entry key="S10" value="3.93145119784751" />
+      <entry key="S30" value="8.231804697260372" />
+      <entry key="S60" value="13.357103700069322" />
+      <entry key="M2" value="22.442689631031048" />
+      <entry key="M5" value="42.02230079410484" />
+      <entry key="M10" value="69.21728627538378" />
+      <entry key="M15" value="91.86761579781566" />
+      <entry key="M30" value="135.37137722512057" />
+      <entry key="H1" value="172.5490803805778" />
+      <entry key="H2" value="197.43908706137665" />
+      <entry key="H4" value="211.92609554723074" />
+      <entry key="D1" value="225.20275294882035" />
+      <entry key="W1" value="227.59738536041797" />
+    </decayedShown>
+  </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 1,
   &quot;fromUser&quot;: false
 }</component>
   <component name="ProjectId" id="3KSSLKKqbWEreaJ80xo2j67gVlp" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
@@ -68,10 +135,13 @@
     "git-widget-placeholder": "master",
     "last_opened_file_path": "U:/Favoris/TP1",
     "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
     "settings.editor.selected.configurable": "com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable",
     "vue.rearranger.settings.migration": "true"
   }
@@ -87,7 +157,7 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-python-sdk-50341a9f1f9c-c2ffad84badb-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-261.26222.68" />
+        <option value="bundled-python-sdk-34611be1ca5a-e0583fc556d1-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-263.7307.206" />
       </set>
     </attachedChunks>
   </component>
@@ -102,6 +172,7 @@
       <workItem from="1794573628479" duration="10059000" />
       <workItem from="1795073932895" duration="7224000" />
       <workItem from="1795084530021" duration="390000" />
+      <workItem from="1796110774186" duration="3608000" />
     </task>
     <task id="LOCAL-00001" summary="maj">
       <option name="closed" value="true" />
@@ -274,17 +345,17 @@
     <option name="LAST_COMMIT_MESSAGE" value="maj" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
-    <SUITE FILE_PATH="coverage/R107$Exo4PT2.coverage" NAME="Exo4PT2 Coverage Results" MODIFIED="1795078754567" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/TP4" />
+    <SUITE FILE_PATH="coverage/R107$Exo6.coverage" NAME="Exo6 Coverage Results" MODIFIED="1795080511429" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/TP4" />
+    <SUITE FILE_PATH="coverage/R107$Exo3.coverage" NAME="Exo3 Coverage Results" MODIFIED="1796113633370" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/TP6" />
     <SUITE FILE_PATH="coverage/Favoris$main.coverage" NAME="main Coverage Results" MODIFIED="1791549653342" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/R107$Exo2PT2.coverage" NAME="Exo2PT2 Coverage Results" MODIFIED="1794575737250" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/TP3" />
-    <SUITE FILE_PATH="coverage/R107$Exo6.coverage" NAME="Exo6 Coverage Results" MODIFIED="1795080511429" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/TP4" />
-    <SUITE FILE_PATH="coverage/R107$Exo2.coverage" NAME="Exo2 Coverage Results" MODIFIED="1795075414142" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/TP4" />
     <SUITE FILE_PATH="coverage/R107$Exo2PT3.coverage" NAME="Exo2PT3 Coverage Results" MODIFIED="1794578334643" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/TP3" />
     <SUITE FILE_PATH="coverage/R107$Exo7.coverage" NAME="Exo7 Coverage Results" MODIFIED="1795081491323" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/TP4" />
-    <SUITE FILE_PATH="coverage/R107$Exo3.coverage" NAME="Exo3 Coverage Results" MODIFIED="1795078426543" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/TP4" />
-    <SUITE FILE_PATH="coverage/R107$Exo4.coverage" NAME="Exo4 Coverage Results" MODIFIED="1795078624572" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/TP4" />
+    <SUITE FILE_PATH="coverage/R107$Exo4PT2.coverage" NAME="Exo4PT2 Coverage Results" MODIFIED="1795078754567" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/TP4" />
+    <SUITE FILE_PATH="coverage/R107$Exo4.coverage" NAME="Exo4 Coverage Results" MODIFIED="1796114255588" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/TP6" />
+    <SUITE FILE_PATH="coverage/R107$Exo2.coverage" NAME="Exo2 Coverage Results" MODIFIED="1796112292645" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/TP6" />
     <SUITE FILE_PATH="coverage/R107$Exo5.coverage" NAME="Exo5 Coverage Results" MODIFIED="1795080397122" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/TP4" />
-    <SUITE FILE_PATH="coverage/R107$Exo3PT4.coverage" NAME="Exo3PT4 Coverage Results" MODIFIED="1794578174679" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/TP3" />
     <SUITE FILE_PATH="coverage/R107$Exo1.coverage" NAME="Exo1 Coverage Results" MODIFIED="1795075372955" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/TP4" />
+    <SUITE FILE_PATH="coverage/R107$Exo3PT4.coverage" NAME="Exo3PT4 Coverage Results" MODIFIED="1794578174679" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/TP3" />
   </component>
 </project>
