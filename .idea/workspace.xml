@@ -5,12 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="2a45841b-f2fa-4375-aa49-dce3f8244183" name="Changes" comment="maj">
-      <change afterPath="$PROJECT_DIR$/TP6/Exo1.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TP6/Exo2.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TP6/Exo3.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TP6/Exo4.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/R107.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/R107.iml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TP6/Exo5.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -172,7 +167,7 @@
       <workItem from="1794573628479" duration="10059000" />
       <workItem from="1795073932895" duration="7224000" />
       <workItem from="1795084530021" duration="390000" />
-      <workItem from="1796110774186" duration="3608000" />
+      <workItem from="1796110774186" duration="4520000" />
     </task>
     <task id="LOCAL-00001" summary="maj">
       <option name="closed" value="true" />
@@ -334,7 +329,15 @@
       <option name="project" value="LOCAL" />
       <updated>1795081576218</updated>
     </task>
-    <option name="localTasksCounter" value="21" />
+    <task id="LOCAL-00021" summary="maj">
+      <option name="closed" value="true" />
+      <created>1796114451265</created>
+      <option name="number" value="00021" />
+      <option name="presentableId" value="LOCAL-00021" />
+      <option name="project" value="LOCAL" />
+      <updated>1796114451265</updated>
+    </task>
+    <option name="localTasksCounter" value="22" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
